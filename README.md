@@ -17,20 +17,24 @@
 
 如下圖所示：
 
-![設定GPU](images/step1.png)
+![設定GPU](https://github.com/Johnknee109/Picture-Upscaler/blob/main/Example%20Images/colab%E4%BB%8B%E9%9D%A2.png)
+
+![設定GPU](https://github.com/Johnknee109/Picture-Upscaler/blob/main/Example%20Images/%E8%A8%AD%E5%AE%9A%20GPU%20%E5%9F%B7%E8%A1%8C%E7%92%B0%E5%A2%83.png)
+
+![設定GPU](https://github.com/Johnknee109/Picture-Upscaler/blob/main/Example%20Images/%E9%81%B8GPU%E5%8A%A0%E9%80%9F.png)
 
 
 ---
 
 ### 2. 上傳圖片壓縮檔
 
-將需要放大或修復的圖片壓縮成 `.zip` 檔案。
+將需要放大或修復的圖片資料夾壓縮成 `.zip` 檔案。
 
 接著將 zip 檔拖曳至 Colab 左側的檔案區域。
 
 如下圖所示：
 
-![上傳zip](images/step2.png)
+![上傳zip](https://github.com/Johnknee109/Picture-Upscaler/blob/main/Example%20Images/%E6%8B%96%E6%9B%B3%E6%AA%94%E6%A1%88%E4%B8%8A%E5%8E%BB.png)
 
 
 支援格式：
@@ -56,7 +60,6 @@
 
 1. 解壓縮圖片
 2. 使用 Real-ESRGAN 進行圖片放大/修復
-3. 將處理完成的圖片重新壓縮
 
 
 ---
@@ -73,9 +76,12 @@ results
 
 裡面會包含處理完成的圖片壓縮檔。
 
+點擊 `.zip` 檔案即可下載處理後的圖片。
+
 如下圖所示：
 
-![下載結果](images/step3.png)
+![下載結果](https://github.com/Johnknee109/Picture-Upscaler/blob/main/Example%20Images/%E9%BB%9Eresult.png)
+
+![下載結果](https://github.com/Johnknee109/Picture-Upscaler/blob/main/Example%20Images/%E4%B8%8B%E8%BC%89%E8%87%AA%E5%B7%B1%E7%9A%84%E6%AA%94%E6%A1%88.png)
 
 
-點擊 `.zip` 檔案即可下載處理後的圖片。
