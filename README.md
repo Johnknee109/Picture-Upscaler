@@ -85,3 +85,15 @@ results
 ![下載結果](https://github.com/Johnknee109/Picture-Upscaler/blob/main/Example%20Images/%E4%B8%8B%E8%BC%89%E8%87%AA%E5%B7%B1%E7%9A%84%E6%AA%94%E6%A1%88.png)
 
 
+
+
+---
+
+## 致謝（Acknowledgements）
+
+本專案使用了以下開源專案，在此感謝原作者及所有貢獻者：
+
+- **Real-ESRGAN**
+  - 作者：Xintao Wang 等人
+  - GitHub：https://github.com/xinntao/Real-ESRGAN
+
