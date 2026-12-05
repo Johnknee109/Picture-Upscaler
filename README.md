@@ -83,9 +83,12 @@
 
 ## 操作示範影片（Demo）
 
-以下影片展示從上傳圖片、執行放大到下載結果的完整操作流程。
 
-[▶ 點此觀看完整操作流程影片](https://github.com/Johnknee109/Picture-Upscaler/blob/main/Example%20Images/%E6%95%B4%E9%AB%94%E6%93%8D%E4%BD%9C%E6%B5%81%E7%A8%8B.mp4)
+
+https://github.com/user-attachments/assets/b6597d13-965a-4a50-8d2b-34244cb82361
+
+
+
 
 
 ---
