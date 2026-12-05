@@ -79,6 +79,13 @@
 ![下載結果](https://github.com/Johnknee109/Picture-Upscaler/blob/main/Example%20Images/%E4%B8%8B%E8%BC%89%E8%87%AA%E5%B7%B1%E7%9A%84%E6%AA%94%E6%A1%88.png)
 
 
+---
+
+## 操作示範影片（Demo）
+
+以下影片展示從上傳圖片、執行放大到下載結果的完整操作流程。
+
+[▶ 點此觀看完整操作流程影片](https://github.com/Johnknee109/Picture-Upscaler/blob/main/Example%20Images/%E6%95%B4%E9%AB%94%E6%93%8D%E4%BD%9C%E6%B5%81%E7%A8%8B.mp4)
 
 
 ---
